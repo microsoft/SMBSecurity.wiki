@@ -4,17 +4,9 @@ These [cmdlets](https://docs.microsoft.com/en-us/powershell/scripting/developer/
 |:---------------------------|
 | The -ComputerName parameter is currently not supported! Please use [PSRemoting](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_remote) to manage servers remotely.     |
 
-# Get-SMBSecurity
-
-
-
-# Get-SMBSecDescription
-
-
-# Get-SMBSecDescriptorNames
-
-
-# Get-SMBSecDescriptorRights
-
+- [Get-SmbSecurity](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurity)
+- [Get-SMBSecDescription](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecDescription)
+- [Get-SMBSecDescriptorNames](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecDescriptorNames)
+- [Get-SMBSecDescriptorRights](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecDescriptorRights)
 
 
