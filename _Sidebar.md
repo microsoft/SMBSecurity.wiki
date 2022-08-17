@@ -21,3 +21,17 @@
 [ADD COPY](https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY)
 
 [SAVE](https://github.com/microsoft/SMBSecurity/wiki/SAVE)
+
+# How-to
+
+- DACL/ACE
+   - [Add a DACL](https://github.com/microsoft/SMBSecurity/wiki/Add-a-DACL)
+   - [Modify a DACL](https://github.com/microsoft/SMBSecurity/wiki/Modify-a-DACL)
+   - [Remove a DACL](https://github.com/microsoft/SMBSecurity/wiki/Remove-a-DACL)
+
+- Backup/Restore
+   - [Backup all SMB security descriptors](https://github.com/microsoft/SMBSecurity/wiki/Backup-all-SMB-security-descriptors)
+   - [Backup a single SMB security descriptor](https://github.com/microsoft/SMBSecurity/wiki/Backup-a-single-SMB-security-descriptor)
+   - [Restore all SMB security descriptors from backup](https://github.com/microsoft/SMBSecurity/wiki/Restore-all-SMB-security-descriptors-from-backup)
+   - [Restore a single SMB security descriptor from backup](https://github.com/microsoft/SMBSecurity/wiki/Restore-a-single-SMB-security-descriptor-from-backup)
+   - [Use the Restore Wizard](https://github.com/microsoft/SMBSecurity/wiki/Use-the-Restore-Wizard)
