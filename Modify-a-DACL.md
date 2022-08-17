@@ -1,0 +1,1 @@
+This how-to covers the full process of change an existing DACL in an SMB security descriptor.
