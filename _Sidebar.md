@@ -9,3 +9,5 @@
 [GET](https://github.com/microsoft/SMBSecurity/wiki/GET)
 
 - [Get-SmbSecurity](https://github.com/microsoft/SMBSecurity/wiki/GET#get-smbsecurity)
+
+[SET](https://github.com/microsoft/SMBSecurity/wiki/SET)
