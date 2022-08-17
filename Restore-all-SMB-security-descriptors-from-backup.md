@@ -1,0 +1,1 @@
+Restoring a full backup will import a registry file that was created by the SMBSecurity module.
