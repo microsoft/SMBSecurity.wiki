@@ -4,4 +4,6 @@
 
 [Terminology](https://github.com/microsoft/SMBSecurity/wiki/Terminology)
 
-# Reference
+# Command Reference
+
+[GET](https://github.com/microsoft/SMBSecurity/wiki/GET)
