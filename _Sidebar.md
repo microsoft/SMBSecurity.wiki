@@ -6,6 +6,31 @@
 
 [Terminology](https://github.com/microsoft/SMBSecurity/wiki/Terminology)
 
+- [SMB Basics](https://github.com/microsoft/SMBSecurity/wiki/SMB-Basics)
+- [Common SMB Implementations](https://github.com/microsoft/SMBSecurity/wiki/Common-SMB-Implementations)
+
+<details close>
+<summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SMB-Security-Descriptors">SMB Security Descriptors</a></summary>
+<p>
+
+   - [SrvsvcConfigInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcConfigInfo) 
+   - [SrvsvcConnection](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcConnection)
+   - [SrvsvcFile](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcFile)
+   - [SrvsvcServerDiskEnum](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcServerDiskEnum)
+   - [SrvsvcSessionInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcSessionInfo)
+   - [SrvsvcShareAdminConnect](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcShareAdminConnect)
+   - [SrvsvcShareAdminInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcShareAdminInfo)
+   - [SrvsvcShareChange](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcShareChange)
+   - [SrvsvcShareConnect](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcShareConnect)
+   - [SrvsvcShareFileInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcShareFileInfo)
+   - [SrvsvcSharePrintInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcSharePrintInfo)
+   - [SrvsvcStatisticsInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcStatisticsInfo)
+   - [SrvsvcTransportEnum](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcTransportEnum)
+   - [SrvsvcDefaultShareInfo](https://github.com/microsoft/SMBSecurity/wiki/SrvsvcDefaultShareInfo)   
+
+</p>
+</details>
+
 </p>
 </details>
 
@@ -43,7 +68,7 @@
 - [New-SMBSecDescriptor](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecDescriptor)
 - [New-SMBSecOwner](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecOwner)
 - [New-SMBSecGroup](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecGroup)
-- [New-SMBSecDACL]()
+- [New-SMBSecDACL](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecDACL)
 
 </p>
 </details>
