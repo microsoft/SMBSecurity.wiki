@@ -1,0 +1,1 @@
+Full SMBSecurity backups are registry exports of the SMB security descriptor key.
