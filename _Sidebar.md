@@ -9,6 +9,10 @@
 [GET](https://github.com/microsoft/SMBSecurity/wiki/GET)
 
 - [Get-SmbSecurity](https://github.com/microsoft/SMBSecurity/wiki/Get-SMBSecurity)
+- [Get-SMBSecDescription](https://github.com/microsoft/SMBSecurity/wiki/Get-SMBSecDescription)
+- [Get-SMBSecDescriptorNames](https://github.com/microsoft/SMBSecurity/wiki/Get-SMBSecDescriptorNames)
+- [Get-SMBSecDescriptorRights](https://github.com/microsoft/SMBSecurity/wiki/Get-SMBSecDescriptorRights)
+
 
 [SET](https://github.com/microsoft/SMBSecurity/wiki/SET)
 
