@@ -1,0 +1,1 @@
+This how-to covers the full process of removing a DACL from an existing SMB security descriptor.
