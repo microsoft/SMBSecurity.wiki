@@ -1,0 +1,1 @@
+Restoring a single SD used an XML file backup, created by the SMBSecurity module. This allows fine-tuned restores of SDs.
