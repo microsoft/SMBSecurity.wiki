@@ -38,7 +38,7 @@
 <summary>Command Reference</summary>
 <p>
 
-<details close>
+<details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/GET">GET</a></summary>
 <p>
 
@@ -50,7 +50,7 @@
 </p>
 </details>
 
-<details close>
+<details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SET">SET</a></summary>
 
 - [Set-SMBSecurityOwner](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityOwner)
@@ -62,7 +62,7 @@
 </p>
 </details>
 
-<details close>
+<details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/NEW">NEW</a></summary>
 
 - [New-SMBSecurityDescriptor](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDescriptor)
@@ -73,7 +73,7 @@
 </p>
 </details>
 
-<details close>
+<details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY">ADD/COPY</a></summary>
 
 - [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
@@ -82,7 +82,7 @@
 </p>
 </details>
 
-<details close>
+<details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SAVE">SAVE/BACKUP/RESTORE</a></summary>
 <p>
 
