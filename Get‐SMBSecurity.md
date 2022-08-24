@@ -12,7 +12,7 @@ The SMBSecurityDescriptor object can be modified to alter the SMB server (Lanman
 
 # Parameters
 
-## -SecurityDescriptorName
+### -SecurityDescriptorName
 
 The name of the SMB SecurityDescriptor to be retrieved. All SMB SecurityDescriptors are returned when this parameter is not present.
 
