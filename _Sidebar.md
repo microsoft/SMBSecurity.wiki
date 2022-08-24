@@ -79,18 +79,11 @@
 - [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
 - [Copy-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Copy%E2%80%90SMBSecurityDACL)
 
-</p>
-</details>
-
-<details close>
-<summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SAVE">SAVE</a></summary>
 
 - [Save‐SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Save%E2%80%90SMBSecurity)
 - [Backup‐SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Backup%E2%80%90SMBSecurity)
 - [Restore‐SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Restore%E2%80%90SMBSecurity)
 
-</p>
-</details>
 
 </p>
 </details>
