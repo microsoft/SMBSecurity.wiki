@@ -39,7 +39,7 @@
 <p>
 
 <details close>
-<summary><a href="https://github.com/microsoft/SMBSecurity/wiki/GET">   GET</a></summary>
+<summary><a href="https://github.com/microsoft/SMBSecurity/wiki/GET">GET</a></summary>
 <p>
 
 - [Get-SmbSecurity](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurity)
@@ -74,7 +74,7 @@
 </details>
 
 <details close>
-<summary><a href="https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY">ADD COPY</a></summary>
+<summary><a href="https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY">ADD/COPY</a></summary>
 
 - [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
 - [Copy-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Copy%E2%80%90SMBSecurityDACL)
