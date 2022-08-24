@@ -43,9 +43,9 @@
 <p>
 
 - [Get-SmbSecurity](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurity)
-- [Get-SMBSecDescription](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescription)
-- [Get-SMBSecDescriptorNames](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorNames)
-- [Get-SMBSecDescriptorRights](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorRights)
+- [Get-SMBSecurityDescription](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescription)
+- [Get-SMBSecurityDescriptorName](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorName)
+- [Get-SMBSecurityDescriptorRight](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorRight)
 
 </p>
 </details>
@@ -53,10 +53,10 @@
 <details close>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SET">SET</a></summary>
 
-- [Set-SMBSecOwner](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityOwner)
-- [Set-SMBSec](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityGroup)
-- [Set-SMBSecDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityDACL)
-- [Set-SmbSecDescriptorDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SmbSecurityDescriptorDACL)
+- [Set-SMBSecurityOwner](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityOwner)
+- [Set-SMBSecurityGroup](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityGroup)
+- [Set-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityDACL)
+- [Set-SmbSecurityDescriptorDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SmbSecurityDescriptorDACL)
 
 
 </p>
@@ -65,10 +65,10 @@
 <details close>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/NEW">NEW</a></summary>
 
-- [New-SMBSecDescriptor](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDescriptor)
-- [New-SMBSecOwner](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityOwner)
-- [New-SMBSecGroup](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityGroup)
-- [New-SMBSecDACL](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDACL)
+- [New-SMBSecurityDescriptor](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDescriptor)
+- [New-SMBSecurityOwner](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityOwner)
+- [New-SMBSecurityGroup](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityGroup)
+- [New-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDACL)
 
 </p>
 </details>
@@ -76,8 +76,8 @@
 <details close>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY">ADD COPY</a></summary>
 
-- [Add-SMBSecDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
-- [Copy-SMBSecDACL](https://github.com/microsoft/SMBSecurity/wiki/Copy%E2%80%90SMBSecurityDACL)
+- [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
+- [Copy-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Copy%E2%80%90SMBSecurityDACL)
 
 </p>
 </details>
