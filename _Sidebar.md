@@ -79,8 +79,8 @@
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY">ADD/COPY</a></summary>
 <p>
 
-- [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
-- [Copy-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Copy%E2%80%90SMBSecurityDACL)
+- [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/blob/main/docs/Add-SMBSecurityDACL.md)
+- [Copy-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/blob/main/docs/Copy-SMBSecurityDACL.md)
 
 </p>
 </details>
