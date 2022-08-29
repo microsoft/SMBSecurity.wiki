@@ -1,31 +1,63 @@
-Retrieves one or more SMB security descriptor(s) from the registry and converts them into an SMBSecurityDescriptor object.
+# Get-SMBSecurity
 
-The SMBSecurityDescriptor object can be modified to alter the SMB server (LanmanServer) security settings. The SMBSecurityDescriptor can be saved to the system once alterations are done.
+## SYNOPSIS
+Retrieves one or more SMB SecurityDescriptor.
 
-| :memo: NOTE                |
-|:---------------------------|
-| The Save-SMBSecurity cmdlet will only accept an SMBSecurityDescriptor object created by Get-SMBSecurity. |
+## SYNTAX
 
-# Syntax
+```
+Get-SMBSecurity [[-SecurityDescriptorName] <String>] [<CommonParameters>]
+```
 
-# Examples
+## DESCRIPTION
+Retrieves one or more SMB SecurityDescriptor (SD) from the local registry. The SDs are converted into an SMBSecurityDescriptor object that can be used to modify the SMB server security capabilities of the Windows computer.
 
-# Parameters
+## EXAMPLES
+
+### Example 1
+```powershell
+PS C:\> Get-SMBSecurity
+```
+
+Returns an array of SMBSecurityDescriptors for all SMB SDs on the system.
+
+
+### Example 2
+```powershell
+PS C:\> $sdDefaultShareInfo = Get-SMBSecurity -SecurityDescriptorName SrvsvcDefaultShareInfo
+```
+
+Returns a single SMBSecurityDescriptor object for SrvsvcDefaultShareInfo.
+
+
+## PARAMETERS
 
 ### -SecurityDescriptorName
+The name of the SMB SecurityDescriptor. The valid set of names are: SrvsvcConfigInfo, SrvsvcConnection, SrvsvcFile, SrvsvcServerDiskEnum, SrvsvcSessionInfo, SrvsvcShareAdminConnect, SrvsvcShareAdminInfo, SrvsvcShareChange, SrvsvcShareConnect, SrvsvcShareFileInfo, SrvsvcSharePrintInfo, SrvsvcStatisticsInfo, SrvsvcTransportEnum, and SrvsvcDefaultShareInfo.
 
-The name of the SMB SecurityDescriptor to be retrieved. All SMB SecurityDescriptors are returned when this parameter is not present.
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: SDName, Name
 
-| Item  | Value  |
-|---|---|
-| Type:  | System.String[] |
-| Parameter Sets:  | None  |
-|  Aliases: | SDName, Name  |
-|   |   |
-| Required:  | False  |
-| Position:  | Named  |
-| Default value:  | None  |
-| Accept pipeline input:  | False  |
-| Accept wildcard characters:  | False  |
+Required: False
+Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
+## INPUTS
+
+### None
+
+## OUTPUTS
+
+### System.Object
+## NOTES
+
+## RELATED LINKS
+https://github.com/microsoft/SMBSecurity/wiki
