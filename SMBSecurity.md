@@ -1,7 +1,7 @@
 
 # SMBSecurity Module
 ## Description
-Fill in the Description
+The SMBSecurity module can read and modify the SMB Server Security Descriptors. The functionality is similar to the old XP PowerToys TweakUI tool, set LanMan Server Admin DACLs feature, but updated and command line based.
 
 ## SMBSecurity Cmdlets
 ### [Add-SMBSecurityDACL](Add-SMBSecurityDACL.md)
