@@ -17,10 +17,13 @@ Commits changes made to SMBSecurityDescriptor(s) to the system. Running this com
 
 ### Example 1
 ```powershell
-PS C:\> Add example code here
+PS C:\> $SD = Get-SMBSecurity -SecurityDescriptorName SrvsvcDefaultShareInfo
+PS C:\> $DACL = $SMBSec.DACL | Where-Object {$_.Account.Username -eq "Everyone"}
+PS C:\> $DACL | Remove-SMBSecurityDACL -SecurityDescriptor $SMBSec
+PS C:\> Save-SMBSecurity -SecurityDescriptor $SMBSec
 ```
 
-Add example description here
+This example removes the Everyone group DACL from the SrvsvcSharePrintInfo SMB SecurityDescriptor, and then saves the change to the system.
 
 ## PARAMETERS
 
@@ -97,4 +100,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
-https://github.com/microsoft/SMBSecurity/wiki
+
+[Save-SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Save%E2%80%90SMBSecurity)

@@ -51,4 +51,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
-https://github.com/microsoft/SMBSecurity/wiki
+
+[Get-SMBSecurityDescriptorRight](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorRight)

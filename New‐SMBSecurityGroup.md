@@ -16,10 +16,11 @@ Creates an SMBSecGroup object. The group can be added to the SMBSecurityDescript
 
 ### Example 1
 ```powershell
-PS C:\> Add example code here
+PS C:\> $account = "NT AUTHORITY\SYSTEM"
+PS C:\> $Group = New-SMBSecurityGroup -Account $account
 ```
 
-Add example description here
+Creates an SMBSecurity Group using the SYSTEM account. This is the recommended group account.
 
 ## PARAMETERS
 
@@ -66,4 +67,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
-https://github.com/microsoft/SMBSecurity/wiki
+
+[New-SMBSecurityGroup](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityGroup)

@@ -17,10 +17,14 @@ Replaces the existing DACL in an SecurityDescriptor with a modified version of t
 
 ### Example 1
 ```powershell
-PS C:\> Add example code here
+PS C:\> $SD = Get-SMBSecurity -SecurityDescriptorName SrvsvcSharePrintInfo
+PS C:\> $DACL = $SD.DACL | Where-Object {$_.Account.Username -eq "DomianGroup"}
+PS C:\> $NewDACL = Copy-SMBSecurityDACL $DACL
+PS C:\> Set-SMBSecurityDACL -DACL $NewDACL -Access Deny
+PS C:\> Set-SmbSecurityDescriptorDACL -SecurityDescriptor $SD -DACL $DACL -NewDACl $NewDACL
 ```
 
-Add example description here
+Creates the SrvsvcSharePrintInfo SMBSecurityDescriptor and then copies the DACL using the DomainGroup account. The DACL is modified to Deny this group access to SrvsvcSharePrintInfo SD. The changes are updated to the SMB SD.
 
 ## PARAMETERS
 
@@ -82,4 +86,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
-https://github.com/microsoft/SMBSecurity/wiki
+
+[Set-SmbSecurityDescriptorDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SmbSecurityDescriptorDACL)
