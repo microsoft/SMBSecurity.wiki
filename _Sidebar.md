@@ -34,6 +34,8 @@
 </p>
 </details>
 
+[SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/SMBSecurity)
+
 <details open>
 <summary>Command Reference</summary>
 <p>
