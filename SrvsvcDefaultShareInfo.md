@@ -18,8 +18,8 @@ ACLs  : Everyone (Allow) {Read}
 
 ```yaml
 FullControl : All permissions are granted.
-Change      : Read, write, and delete access.
-Read        : Read-only access.
+Change      : Read, execute, synchronize, write, and delete access.
+Read        : Read, execute, and synchronize access.
 ```
 
 # Example
@@ -30,6 +30,7 @@ This example is from Windows Server 2019. The ACL defaults may vary by version o
 - Create a new share.
 
 ```PowerShell
+New-Item -Path C:\Test -ItemType Directory -Force
 New-SmbShare -Name "Test" -Path "C:\Test"
 ```
 
@@ -47,6 +48,11 @@ IdentityReference : Everyone
 IsInherited       : False
 InheritanceFlags  : ContainerInherit, ObjectInherit
 PropagationFlags  : None
+```
+- Remove the share.
+
+```powershell
+Remove-SmbShare Test -Force
 ```
 
 - Run these commands to create the SMBSecurityDescriptor object for SrvsvcDefaultShareInfo.
@@ -67,3 +73,72 @@ Group       : NT AUTHORITY\SYSTEM
 DACL        : {Everyone (Allow) {Read}}
 ```
 
+- Add an Authenticated Users DACL with Change rights.
+
+```PowerShell
+$DACLSplat = @{
+                SecurityDescriptorName = 'SrvsvcDefaultShareInfo'
+                Access                 = 'Allow'
+                Right                  = 'Change'
+                Account                = "Authenticated Users"
+            }
+            
+$newDACL = New-SMBSecurityDACL @DACLSplat
+Add-SMBSecurityDACL -SecurityDescriptor $SD -DACL $newDACL
+$SD
+```
+
+```
+DisplayName : SMB SecurityDescriptor Object
+Name        : SrvsvcDefaultShareInfo
+Description : Default Share Permissions
+Owner       : NT AUTHORITY\SYSTEM
+Group       : NT AUTHORITY\SYSTEM
+DACL        : {Everyone (Allow) {Read}, NT AUTHORITY\Authenticated Users (Allow) {Change}}
+```
+
+- Remove the Everyone account.
+
+```PowerShell
+$DACL = $SD.DACL | Where-Object {$_.Account.Username -eq "Everyone"}
+$DACL | Remove-SMBSecurityDACL -SecurityDescriptor $SD
+$SD
+```
+Output:
+```
+DisplayName : SMB SecurityDescriptor Object
+Name        : SrvsvcDefaultShareInfo
+Description : Default Share Permissions
+Owner       : NT AUTHORITY\SYSTEM
+Group       : NT AUTHORITY\SYSTEM
+DACL        : {NT AUTHORITY\Authenticated Users (Allow) {Change}}
+```
+
+- Save the changes to the SMB SecurityDescriptor.
+
+```powershell
+Save-SMBSecurity -SecurityDescriptor $SD
+```
+
+- Confirm that the changes were written to the registry.
+
+```powershell
+Get-SMBSecurity $sdName
+```
+
+- The Server service (LanmanServer) must be restarted for the SMB SecurityDescriptor to be updated. Alternately, the server can be rebooted.
+
+| ⚠️ WARNING ⚠️ |
+|----------------|
+| Restarting the Server service will cause all SMB file server connections to the server to be disconnected! |
+
+```powershell
+Restart-Service LanmanServer -Force
+```
+
+- Create the Test share again and confirm that the defaults have changed.
+
+```PowerShell
+New-SmbShare -Name "Test" -Path "C:\Test"
+(Get-SmbShare Test).PresetPathAcl.Access
+```
