@@ -18,19 +18,19 @@ Creates an SMBSecurityDescriptor object. This cmdlet can be used in advanced scr
 ### Example 1
 ```powershell
 PS C:\> $DACLs = @()
-PS C:\> $DACLSplat = @{
->     SecurityDescriptor = 'SrvsvcDefaultShareInfo'
->     Access             = 'Allow'
->     Right              = 'FullControl'
->     Account            = "Administrators"
-> }
+PS C:\> $DACLSplat = @{ 
+               SecurityDescriptor = 'SrvsvcDefaultShareInfo'
+               Access             = 'Allow'
+               Right              = 'FullControl'
+               Account            = "Administrators"
+           }
 PS C:\> $DACL = New-SMBSecurityDACL @DACLSplat
 PS C:\> $DACLSplat2 = @{
->     SecurityDescriptor = 'SrvsvcDefaultShareInfo'
->     Access             = 'Allow'
->     Right              = 'Read'
->     Account            = "Authenticated Users"
-> }
+               SecurityDescriptor = 'SrvsvcDefaultShareInfo'
+               Access             = 'Allow'
+               Right              = 'Read'
+               Account            = "Authenticated Users"
+           }
 PS C:\> $DACL2 = New-SMBSecurityDACL @DACLSplat2
 PS C:\> $DACLs += $DACL
 PS C:\> $DACLs += $DACL2
