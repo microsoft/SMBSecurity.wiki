@@ -1,4 +1,4 @@
-A security descriptor (SD) is used to define permissions for an object or service within Windows. SMB uses SDs to control access to the file and print server settings within Windows.
+A [security descriptor](https://docs.microsoft.com/en-us/windows/win32/secauthz/security-descriptors) (SD) is used to define permissions for an object or service within Windows. SMB uses SDs to control access to the file and print server settings within Windows.
 
 There are currently fourteen (14) SDs in Windows, as of Windows Server 2022 and Windows 11 22H2. These are:
 
