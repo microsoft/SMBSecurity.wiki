@@ -130,7 +130,7 @@ Get-SMBSecurity $sdName
 
 | ⚠️ WARNING ⚠️ |
 |----------------|
-| Restarting the Server service will cause all SMB file server connections to the server to be disconnected! |
+| Restarting the Server service will cause all SMB file server connections to be disconnected! |
 
 ```powershell
 Restart-Service LanmanServer -Force
@@ -138,7 +138,22 @@ Restart-Service LanmanServer -Force
 
 - Create the Test share again and confirm that the defaults have changed.
 
+| 🗒️ NOTE |
+|----------|
+| There is currently a bug which causes modifications made to SrvsvcDefaultShareInfo to be ignored. Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
+
 ```PowerShell
 New-SmbShare -Name "Test" -Path "C:\Test"
 (Get-SmbShare Test).PresetPathAcl.Access
 ```
+
+Output:
+```
+FileSystemRights  : Modify, Synchronize
+AccessControlType : Allow
+IdentityReference : NT AUTHORITY\Authenticated Users
+IsInherited       : False
+InheritanceFlags  : ContainerInherit, ObjectInherit
+PropagationFlags  : None
+```
+
