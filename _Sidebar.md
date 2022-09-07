@@ -98,6 +98,9 @@
 </p>
 </details>
 
+</p>
+</details>
+
 <details open>
 <summary>How-to</summary>
 <p>
