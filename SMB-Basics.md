@@ -2,17 +2,17 @@
 
 ## SMB
 
-Server Message Block (SMB) is a network file system protocol. It converts file system calls and data into network packets, which are passed between two computers. This allows one computer, called the file server or SMB server, to share files with other computers on the network or a connected network.
+Server Message Block (SMB) is a network file system protocol. It converts file system calls and data into network packets, which are passed between two computers.
 
 ## Dialects and versions
 
 SMB has a number of dialects. Each dialect is a variation of the SMB protocol; adding things like security updates, new feature, performance optimizations and so on. 
 
-Various dialects have been grouped together into a version of SMB. This is done to simplify discussing and marketing SMB.
+Various dialects have been grouped together into versions of SMB. This is done to simplify discussing and marketing SMB.
 
 # SMB Server vs SMB Client
 
-It's best to ignore the operating system name when thinking about SMB server and SMB client. The same device can be both SMB server and SMB client at the same time.
+It is best to ignore the operating system name when thinking about SMB server and SMB client. The same device can be both SMB server and SMB client at the same time.
 
 ## SMB Server
 
@@ -37,6 +37,10 @@ SMB1 is a term used for the original dialects of SMB. This is a group of all the
 
 Microsoft has [deprecated SMBv1](https://aka.ms/StopUsingSmb1) and is in the process of [removing it from Windows](https://techcommunity.microsoft.com/t5/storage-at-microsoft/smb1-now-disabled-by-default-for-windows-11-home-insiders-builds/ba-p/3289473). The short version of why has to do with security. SMBv1 is about 40 years old and hasn't been updated in over 25 years (as of 2022). It is a big gaping security hole on networks, as [WannaCry](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack) and its variants showed. Plus, SMB1 is all plain text, which cannot be used on secured networks.
 
+SMB1 is also deprecated in Samaba, starting with [version 4.11](https://github.com/samba-team/samba/blob/59cca4c5d699be80b4ed22b40d8914787415c507/WHATSNEW.txt). SMB1 is also disabled by default on macOS 10.15 (Catalina) and newer.
+
+While it is possible to enable SMB1 to access legacy devices, it is not recommended. Please considered updating the legacy devices whenever possible.
+
 ## SMB2
 
 SMB2 is based on an open protocol specification maintained by Microsoft called [MS-SMB2](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-smb2/5606ad47-5ee0-437a-817e-70c366052962).
@@ -47,4 +51,4 @@ SMB2 introduced a number of network and performance optimizations, plus a number
 
 SMB3 and its dialects belongs to the MS-SMB2 protocol specification family. The current version, SMB 3.1.1, was designed to be modified in a way that new dialects would not be needed for quite some time.
 
-On a historical note: There was a large change to MS-SMB2 after SMB2 dialect 2.1 was released, adding a number of data center features. SMB 3.0 was originally called SMB 2.2, and you can still see SMB 2.2 referenced in some old documents online. Microsoft marketing decided it should be named SMB3 to denote a major update to the protocol.
+On a historical note: There was a large change made to MS-SMB2 after the SMB2 dialect 2.1 was released, adding a number of data center centric features. SMB 3.0 was originally called SMB 2.2, and you can still see SMB 2.2 referenced in some old documents online. Microsoft marketing decided it should be named SMB3 to denote a major update to the protocol.
