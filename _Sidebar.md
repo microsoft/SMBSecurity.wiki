@@ -42,60 +42,60 @@
 
 <details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/GET">GET</a></summary>
-<p>
+
 
 - [Get-SmbSecurity](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurity)
 - [Get-SMBSecurityDescription](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescription)
 - [Get-SMBSecurityDescriptorName](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorName)
 - [Get-SMBSecurityDescriptorRight](https://github.com/microsoft/SMBSecurity/wiki/Get%E2%80%90SMBSecurityDescriptorRight)
 
-</p>
+
 </details>
 
 <details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/NEW">NEW</a></summary>
-<p>
+
 
 - [New-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDACL)
 - [New-SMBSecurityDescriptor](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityDescriptor)
 - [New-SMBSecurityGroup](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityGroup)
 - [New-SMBSecurityOwner](https://github.com/microsoft/SMBSecurity/wiki/New%E2%80%90SMBSecurityOwner)
 
-</p>
+
 </details>
 
 <details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SET">SET</a></summary>
-<p>
+
 
 - [Set-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityDACL)
 - [Set-SmbSecurityDescriptorDACL](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SmbSecurityDescriptorDACL)
 - [Set-SMBSecurityGroup](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityGroup)
 - [Set-SMBSecurityOwner](https://github.com/microsoft/SMBSecurity/wiki/Set%E2%80%90SMBSecurityOwner)
 
-</p>
+
 </details>
 
 <details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/ADD-COPY">ADD/COPY/REMOVE</a></summary>
-<p>
+
 
 - [Add-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Add%E2%80%90SMBSecurityDACL)
 - [Copy-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Copy%E2%80%90SMBSecurityDACL)
 - [Remove-SMBSecurityDACL](https://github.com/microsoft/SMBSecurity/wiki/Remove%E2%80%90SMBSecurityDACL)
 
-</p>
+
 </details>
 
 <details open>
 <summary><a href="https://github.com/microsoft/SMBSecurity/wiki/SAVE">SAVE/BACKUP/RESTORE</a></summary>
-<p>
+
 
 - [Save‐SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Save%E2%80%90SMBSecurity)
 - [Backup‐SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Backup%E2%80%90SMBSecurity)
 - [Restore‐SMBSecurity](https://github.com/microsoft/SMBSecurity/wiki/Restore%E2%80%90SMBSecurity)
 
-</p>
+
 </details>
 
 </p>
@@ -107,18 +107,18 @@
 
 <details close>
 <summary>Work with DACLs</summary>
-<p>
+
 
    - [Add a DACL](https://github.com/microsoft/SMBSecurity/wiki/Add-a-DACL)
    - [Modify a DACL](https://github.com/microsoft/SMBSecurity/wiki/Modify-a-DACL)
    - [Remove a DACL](https://github.com/microsoft/SMBSecurity/wiki/Remove-a-DACL)
 
-</p>
+
 </details>
 
 <details close>
 <summary>Backup/Restore</summary>
-<p>
+
 
    - [Backup all SMB security descriptors](https://github.com/microsoft/SMBSecurity/wiki/Backup-all-SMB-security-descriptors)
    - [Backup a single SMB security descriptor](https://github.com/microsoft/SMBSecurity/wiki/Backup-a-single-SMB-security-descriptor)
@@ -126,7 +126,7 @@
    - [Restore a single SMB security descriptor from backup](https://github.com/microsoft/SMBSecurity/wiki/Restore-a-single-SMB-security-descriptor-from-backup)
    - [Use the Restore Wizard](https://github.com/microsoft/SMBSecurity/wiki/Use-the-Restore-Wizard)
 
-</p>
+
 </details>
 
 </p>
