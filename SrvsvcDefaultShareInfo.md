@@ -1,6 +1,6 @@
 # Summary
 
-Modifies the default permissions used when a new share is created.
+Modifies the default permissions used when a new share is created. Supplying permissions when creating the share will overwrite the default settings. The defaults are used in File Explorer and when no explicit permissions are supplied.
 
 # Default values
 
@@ -12,7 +12,7 @@ ACLs  : Everyone (Allow) {Read}
 
 | ❗Special Note ❗ |
 |--------------------|
-| The SrvsvcDefaultShareInfo SMB security descriptor (SD) does not appear in the registry by default. This is the expected behavior. The SMB SD will only appear when modified. |
+| The SrvsvcDefaultShareInfo SMB security descriptor (SD) does not appear in the registry by default. This is the expected behavior. The SrvsvcDefaultShareInfo SMB SD will only appear when modified. |
 
 # Rights
 
@@ -140,7 +140,7 @@ Restart-Service LanmanServer -Force
 
 | 🗒️ NOTE |
 |----------|
-| There is currently a bug which causes modifications made to SrvsvcDefaultShareInfo to be ignored. Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
+| There is currently a bug which causes modifications made to SrvsvcDefaultShareInfo to be ignored. Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. This bug is currently being addressed. This page will be updated when the public fix has been released. |
 
 ```PowerShell
 New-SmbShare -Name "Test" -Path "C:\Test"
