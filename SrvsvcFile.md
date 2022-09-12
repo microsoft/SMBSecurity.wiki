@@ -10,8 +10,8 @@ These values were collected from Windows Server 2019 in September 2022. These va
 Owner : NT AUTHORITY\SYSTEM
 Group : NT AUTHORITY\SYSTEM
 ACLs  : BUILTIN\Administrators (Allow) {FullControl}
-        Server Operators (Allow) {FullControl}
-        BUILTIN\Power Users (Allow) {FullControl}
+        Server Operators       (Allow) {FullControl}
+        BUILTIN\Power Users    (Allow) {FullControl}
 ```
 
 # Rights
