@@ -9,11 +9,11 @@ These values were collected from Windows Server 2019 in September 2022. These va
 ```yaml
 Owner : NT AUTHORITY\SYSTEM
 Group : NT AUTHORITY\SYSTEM
-ACLs  : BUILTIN\Administrators (Allow) {FullControl}
-         Server Operators (Allow) {FullControl}
-         BUILTIN\Power Users (Allow) {FullControl}
-         BUILTIN\Guests (Deny) {FullControl}
-         NT AUTHORITY\ANONYMOUS LOGON (Deny) {FullControl}
+ACLs  : BUILTIN\Administrators            (Allow) {FullControl}
+         Server Operators                 (Allow) {FullControl}
+         BUILTIN\Power Users              (Allow) {FullControl}
+         BUILTIN\Guests                   (Deny)  {FullControl}
+         NT AUTHORITY\ANONYMOUS LOGON     (Deny)  {FullControl}
          NT AUTHORITY\Authenticated Users (Allow) {FullControl}
 ```
 
