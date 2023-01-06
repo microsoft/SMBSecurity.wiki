@@ -142,7 +142,7 @@ Restart-Service LanmanServer -Force
 
 | 🗒️ NOTE |
 |----------|
-| There is currently a bug which causes modifications made to SrvsvcDefaultShareInfo to be ignored. Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. This bug is currently being addressed. This page will be updated when the public fix has been released. |
+| Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
 
 ```PowerShell
 New-SmbShare -Name "Test" -Path "C:\Test"
