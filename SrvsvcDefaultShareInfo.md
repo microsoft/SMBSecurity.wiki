@@ -6,6 +6,14 @@ Modifies the default permissions used when a new share is created. Supplying per
 |----------|
 | Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
 
+## Share Permissions with CMD and PowerShell
+
+The share permissions should be defined when creating the share via command line (CMD) or PowerShell (pwsh). Each of these tools, such as "net use" and New-SmbShare, have a tool-specific default that is independent of SrvsvcDefaultShareInfo.
+
+Defining share permissions when creating the share will override the tool's default setting. Any scripted or CLI-based process, such as a logon script, must therefore define the share permissions as part of the share mapping process.
+
+For example, using New-SmbShare with -ChangeAccess, -ReadAccess, and/or -FullAccess will create the share without the Everyone group, unless the Everyone group is added as part of the command.
+
 # Default values
 
 These values were collected from Windows Server 2019 in September 2022. These values may be different on other versions of Windows and may change in the future by Windows Update or in future versions of Windows.
