@@ -41,9 +41,10 @@ Read        : Read, execute, and synchronize access.
 This example is from Windows Server 2019. The ACL defaults may vary by version of Windows.
 
 - Open an elevated PowerShell terminal (Run as Administrator). Both Windows PowerShell 5.1 and PowerShell 7+ are supported.
-- Create a new share.
+- Create a new share using Windows Explorer or PowerShell.
 
 ```PowerShell
+# PowerShell example
 New-Item -Path C:\Test -ItemType Directory -Force
 New-SmbShare -Name "Test" -Path "C:\Test"
 ```
@@ -150,14 +151,13 @@ Get-SMBSecurity $sdName
 Restart-Service LanmanServer -Force
 ```
 
-- Create the Test share again and confirm that the defaults have changed.
+- Create the Test share using Windows Explorer and confirm that the defaults have changed.
 
 | 🗒️ NOTE |
 |----------|
 | In case you didn't see it the first time... Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
 
 ```PowerShell
-New-SmbShare -Name "Test" -Path "C:\Test"
 (Get-SmbShare Test).PresetPathAcl.Access
 ```
 
