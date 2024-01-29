@@ -2,6 +2,10 @@
 
 Modifies the default permissions used when a new share is created. Supplying permissions when creating the share will overwrite the default settings. The defaults are used in File Explorer and when no explicit permissions are supplied.
 
+| 🗒️ NOTE |
+|----------|
+| Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
+
 # Default values
 
 These values were collected from Windows Server 2019 in September 2022. These values may be different on other versions of Windows and may change in the future by Windows Update or in future versions of Windows.
@@ -142,7 +146,7 @@ Restart-Service LanmanServer -Force
 
 | 🗒️ NOTE |
 |----------|
-| Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
+| In case you didn't see it the first time... Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
 
 ```PowerShell
 New-SmbShare -Name "Test" -Path "C:\Test"
