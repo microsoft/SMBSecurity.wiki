@@ -1,12 +1,12 @@
 # Summary
 
-Modifies the default permissions used when a new share is created. Supplying permissions when creating the share will overwrite the default settings. The defaults are used in File Explorer and when no explicit permissions are supplied.
+Modifies the default permissions used when a new share is created. Supplying permissions when creating the share will overwrite the default settings. These default permissions are used only when mapping a drive via File Explorer.
 
 | 🗒️ NOTE |
 |----------|
 | Creating the share with File Explorer is currently the only known share creation method that reads SrvsvcDefaultShareInfo. |
 
-## Share Permissions with CMD and PowerShell
+## Share Permissions with CMD and PowerShell Drive Mapping Tools
 
 The share permissions should be defined when creating the share via command line (CMD) or PowerShell (pwsh). Each of these tools, such as "net use" and New-SmbShare, have a tool-specific default that is independent of SrvsvcDefaultShareInfo.
 
