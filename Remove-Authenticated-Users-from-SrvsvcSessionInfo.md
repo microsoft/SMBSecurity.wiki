@@ -29,5 +29,5 @@ The updated DefaultSecurity key has been exported to: C:\Scripts\SMBSecurity\Rem
 
 The binary string for the updated SrvsvcSessionInfo registry value is:
 
-01041281000<snip>
+010004<snip>
 ```
