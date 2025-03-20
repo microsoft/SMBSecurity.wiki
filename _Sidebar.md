@@ -103,7 +103,10 @@
 
 <details open>
 <summary>How-to</summary>
+
    - [Remove Authenticated Users from SessionInfo](https://github.com/microsoft/SMBSecurity/wiki/Remove-Authenticated-Users-from-SrvsvcSessionInfo)
+
+</details>
 <p>
 
 <details close>
